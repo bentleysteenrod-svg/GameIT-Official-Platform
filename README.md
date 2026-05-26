@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>Imagination Has No Limit</title>
+    <title>GameIT</title>
     <meta name="description" content="Imagination Has No Limit — built on Replit." />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="Imagination Has No Limit" />
+    <meta property="og:title" content="GameIT Devopler Portal" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
